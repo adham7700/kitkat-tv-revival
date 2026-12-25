@@ -1,0 +1,76 @@
+# Secrets & local credentials
+.env*
+yt_cookies.txt
+*.key
+*.jks
+*.keystore
+*.pem
+local.properties
+tv_adb_state.json
+
+# Backup, rollback & audit artifacts
+*.bak
+*.bak_*
+*.*_bak
+*.phase1_failed
+*.phase1_orig
+rollback_backup_*/
+recovery_audit_*/
+cacerts_backup/
+system_backup/
+missing_roots/
+20-dns.conf.new
+
+# Build outputs & compiled binaries
+build/
+.gradle/
+app/build/
+*.apk
+*.aab
+*.dex
+*.class
+*.exe
+*.pdb
+*.so
+*.zip
+*.rar
+*.mp4
+TvServer
+rtk_wfd
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Debug logs, traces, dumps & screenshots
+*.log
+*.txt
+!**/assets/*.txt
+*.png
+screen.png
+*.iml
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Investigation & reverse-engineering scratch directories
+audio_investigation/
+cima_probe/
+evidence/
+native_launcher_investigation/
+rtk_mediabrowser_extract/
+screenshots/
+syslib/
+tls_probe/
+tv_source_investigation/
+
+# One-off patch, reverse-engineering & rollback scripts
+patch_*.py
+rollback.py
+run_agent.py
+run_agent.bat
+jac_smart_hub/refresh_cookies.ps1
+find_xref.c
+test_wink_bridge.ps1
+run_live_wfd_test.ps1

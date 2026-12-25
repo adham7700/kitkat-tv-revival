@@ -1,0 +1,2 @@
+rootProject.name = "jac_cast"
+include ':app'
